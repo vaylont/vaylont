@@ -1,5 +1,22 @@
 ## Hi there 👋
 
+### 🕐 Road to FullStack dev...
+<b>
+- SQL✅ <br>
+- Python✅<br>
+- Html✅<br>
+- Css🧐<br>
+- Django⏳</b>
+
+## My projects:
+
+### C#
+<a href="https://github.com/vaylont/Aurora_Launcher">Aurora Launcher</a> - FrameWork Wpf. Launcher with downloading by url. Db: Postgres.
+
+### Python
+<a href="https://github.com/vaylont/PallyInfoBalanceTgNotify">PallyInfoBalanceTgNotify</a> - Telegram notifications from Pally.info using API.
+
+### New projects soon...
 <!--
 **vaylont/vaylont** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
