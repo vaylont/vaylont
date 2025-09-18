@@ -5,8 +5,8 @@
 - SQL✅ <br>
 - Python✅<br>
 - Html✅<br>
-- Css🧐<br>
-- Django⏳</b>
+- Css✅<br>
+- Django🧐</b>
 
 ## My projects:
 
